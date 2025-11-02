@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: linear-gradient(180deg, #fef6fb 0%, #f3f7ff 50%, #ffffff 100%);
+}
+
+body {
+  @apply text-slate-700 bg-no-repeat;
+  background: var(--background);
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold text-slate-800;
+  }
+
+  ::selection {
+    background: rgba(250, 183, 201, 0.6);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/60 shadow-lg;
+  }
+}
